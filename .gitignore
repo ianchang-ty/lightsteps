@@ -1,0 +1,15 @@
+# Build outputs
+LightSteps.exe
+光阶.exe
+Check.exe
+*.pdb
+
+# Runtime configuration and test workspace
+Config/
+Tests/
+
+# Archives and temporary files
+*.zip
+*.bak
+*.tmp
+.vs/
